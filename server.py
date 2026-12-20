@@ -119,7 +119,13 @@ def eti_search_knowledge(query: str, module: Optional[str] = None, max_results: 
         "message": "No matching excerpts found." if not results else "Results are excerpts from the local ETI reference library."
     }
 
-@mcp.tool
+@mcp.tool(
+    annotations=ToolAnnotations(
+        readOnlyHint=True,
+        destructiveHint=False,
+        openWorldHint=False
+    )
+)
 def eti_validate_epistemic_claim(claim: str) -> dict:
     """Provide a preliminary E1-E4 epistemic classification checklist for a claim.
 
@@ -161,7 +167,13 @@ def eti_validate_epistemic_claim(claim: str) -> dict:
         "recommended_next_step": "Request the original source, method, data, and independent replication before treating the claim as established."
     }
 
-@mcp.tool
+@mcp.tool(
+    annotations=ToolAnnotations(
+        readOnlyHint=True,
+        destructiveHint=False,
+        openWorldHint=False
+    )
+)
 def eti_build_communication_protocol(
     objective: str,
     message_content: str,
