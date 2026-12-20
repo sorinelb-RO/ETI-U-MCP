@@ -1,0 +1,23 @@
+{
+  "project": "ETI U IN A BOX",
+  "library_type": "bundled_reference_materials",
+  "documents": [
+    "ETI-AI-Technosignature-Analysis.md",
+    "ETI-Astrolinguistics-Math.md",
+    "ETI-Epistemic-Validation.md",
+    "ETI-Exopolitics-Security.md",
+    "ETI-Heptapoda-B.md",
+    "ETI-Quantum-BioInterface.md",
+    "ETI-archive.md",
+    "ETIU-Anexa-A.md",
+    "ETIU-charter-fondator.md",
+    "No Limits to Learning.docx",
+    "advisor-skill.md",
+    "editor-skill.md",
+    "knowledge-index.source.json",
+    "librarian-skill.md",
+    "roommate-skill.md",
+    "tutor-skill.md"
+  ],
+  "note": "Files are sourced from the uploaded ETI U IN A BOX 0.10.5 package."
+}
