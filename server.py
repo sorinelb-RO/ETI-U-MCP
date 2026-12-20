@@ -60,11 +60,11 @@ def tokenize(value: str) -> set[str]:
     return {t.lower() for t in re.findall(r"[A-Za-z0-9À-ž_'-]{2,}", value)}
 
 @mcp.tool(
-    annotations={
-        "readOnlyHint": True,
-        "destructiveHint": False,
-        "openWorldHint": False
-    }
+    annotations=ToolAnnotations(
+        readOnlyHint=True,
+        destructiveHint=False,
+        openWorldHint=False
+    )
 )
 def eti_search_knowledge(query: str, module: Optional[str] = None, max_results: int = 5) -> dict:
     """Search the ETI U IN A BOX reference library and return relevant excerpts with source names.
