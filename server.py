@@ -201,10 +201,20 @@ async def health(request: Request):
         "mcp_endpoint": "/mcp"
     })
 
+async def openai_domain_challenge(request: Request):
+    return PlainTextResponse(
+        "hx16wqXeCKsoLRl_IviOgkHiPlS3XFqWsHNjcrd7lDo"
+    )
+
 mcp_app = mcp.http_app(path="/mcp")
 app = Starlette(
     routes=[
         Route("/health", health, methods=["GET"]),
+        Route(
+            "/.well-known/openai-apps-challenge",
+            openai_domain_challenge,
+            methods=["GET"],
+        ),
         Mount("/", app=mcp_app),
     ],
     lifespan=mcp_app.lifespan,
