@@ -126,7 +126,7 @@ def eti_search_knowledge(query: str, module: Optional[str] = None, max_results: 
         openWorldHint=False
     )
 )
-def eti_validate_epistemic_claim(claim: str) -> dict:
+def eti_classify_epistemic_claim(claim: str) -> dict:
     """Provide a preliminary E1-E4 epistemic classification checklist for a claim.
 
     This is a reasoning aid, not an automated scientific fact-check or verification.
